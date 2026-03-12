@@ -1,0 +1,707 @@
+Loaded HTML successfully
+Length: 448289 characters
+
+===== CONTEXT FOR ABYSS =====
+h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:23">
+													13%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+							</tr>
+		
+						<tr class="pr-global-row ">
+				<td style="white-space: nowrap; padding-top: 0; padding-bottom: 0;">
+											<span class="map-pseudo-icon">A</span>
+						Abyss										
+				</td>
+				<td class="mod-right">7</td>
+				<td class="mod-right">
+											48%
+									</td>
+				<td class="mod-right">
+											52%
+									</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:38">
+													21%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:115">
+													64%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:167">
+													93%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:52">
+													29%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:115">
+													64%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:167">
+													93%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:13">
+													7%
+											</td>
+									<td class="mod-colo
+
+============================================================
+
+===== CONTEXT FOR BIND =====
+h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+							</tr>
+		
+						<tr class="pr-global-row ">
+				<td style="white-space: nowrap; padding-top: 0; padding-bottom: 0;">
+											<span class="map-pseudo-icon">B</span>
+						Bind										
+				</td>
+				<td class="mod-right">4</td>
+				<td class="mod-right">
+											72%
+									</td>
+				<td class="mod-right">
+											28%
+									</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:158">
+													88%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:113">
+													63%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:45">
+													25%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:45">
+													25%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:113">
+													63%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:68">
+													38%
+											</td>
+									<td class="mod-color-s
+
+============================================================
+
+===== CONTEXT FOR BREEZE =====
+h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:14">
+													8%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:14">
+													8%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+							</tr>
+		
+						<tr class="pr-global-row ">
+				<td style="white-space: nowrap; padding-top: 0; padding-bottom: 0;">
+											<span class="map-pseudo-icon">B</span>
+						Breeze										
+				</td>
+				<td class="mod-right">5</td>
+				<td class="mod-right">
+											48%
+									</td>
+				<td class="mod-right">
+											52%
+									</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:180">
+													100%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:180">
+													100%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:108">
+													60%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:180">
+													100%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:54">
+													30%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-col
+
+============================================================
+
+===== CONTEXT FOR HAVEN =====
+-h:11">
+													6%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:9">
+													5%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:7">
+													4%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:2">
+													1%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:2">
+													1%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:2">
+													1%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+							</tr>
+		
+						<tr class="pr-global-row ">
+				<td style="white-space: nowrap; padding-top: 0; padding-bottom: 0;">
+											<span class="map-pseudo-icon">H</span>
+						Haven										
+				</td>
+				<td class="mod-right">9</td>
+				<td class="mod-right">
+											56%
+									</td>
+				<td class="mod-right">
+											44%
+									</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:140">
+													78%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:140">
+													78%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:130">
+													72%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:40">
+													22%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:40">
+													22%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:79">
+													44%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-colo
+
+============================================================
+
+===== CONTEXT FOR PEARL =====
+t-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+							</tr>
+		
+						<tr class="pr-global-row ">
+				<td style="white-space: nowrap; padding-top: 0; padding-bottom: 0;">
+											<span class="map-pseudo-icon">P</span>
+						Pearl										
+				</td>
+				<td class="mod-right">6</td>
+				<td class="mod-right">
+											52%
+									</td>
+				<td class="mod-right">
+											48%
+									</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:14">
+													8%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:121">
+													67%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:166">
+													92%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:76">
+													42%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:76">
+													42%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:76">
+													42%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:14">
+													8%
+											</td>
+									<td class="mod-color
+
+============================================================
+
+===== CONTEXT FOR SPLIT =====
+-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:11">
+													6%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+							</tr>
+		
+						<tr class="pr-global-row ">
+				<td style="white-space: nowrap; padding-top: 0; padding-bottom: 0;">
+											<span class="map-pseudo-icon">S</span>
+						Split										
+				</td>
+				<td class="mod-right">8</td>
+				<td class="mod-right">
+											49%
+									</td>
+				<td class="mod-right">
+											51%
+									</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:180">
+													100%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:135">
+													75%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:90">
+													50%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:45">
+													25%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:79">
+													44%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:124">
+													69%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:0">
+													0%
+											</td>
+									<td class="mod-color-sq mod-center" style="--stat-h:56">
+													31%
+											</td>
+									<td class="mod-col
+
+============================================================
+
+Found 6 occurrences of 'pick rate'
+
+===== PICK RATE MATCH 1 =====
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+	<head>
+		<title>
+			Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg		</title>
+
+					<meta name="description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+				<meta charset="utf-8">
+
+		<meta property="og:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+		<meta property="og:site_name" content="VLR.gg">
+
+					<meta property="og:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta property="og:image" content="/img/vlr/favicon.png">
+					
+					<meta name="twitter:card" content="summary">
+		
+					<meta name="twitter:site" content="@vlrdotgg">
+		
+		<meta name="twitter:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg
+
+============================================================
+
+===== PICK RATE MATCH 2 =====
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+	<head>
+		<title>
+			Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg		</title>
+
+					<meta name="description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+				<meta charset="utf-8">
+
+		<meta property="og:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+		<meta property="og:site_name" content="VLR.gg">
+
+					<meta property="og:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta property="og:image" content="/img/vlr/favicon.png">
+					
+					<meta name="twitter:card" content="summary">
+		
+					<meta name="twitter:site" content="@vlrdotgg">
+		
+		<meta name="twitter:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+
+					<meta name="twitter:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta na
+
+============================================================
+
+===== PICK RATE MATCH 3 =====
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+	<head>
+		<title>
+			Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg		</title>
+
+					<meta name="description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+				<meta charset="utf-8">
+
+		<meta property="og:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+		<meta property="og:site_name" content="VLR.gg">
+
+					<meta property="og:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta property="og:image" content="/img/vlr/favicon.png">
+					
+					<meta name="twitter:card" content="summary">
+		
+					<meta name="twitter:site" content="@vlrdotgg">
+		
+		<meta name="twitter:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+
+					<meta name="twitter:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta name="twitter:image" content="https://www.vlr.gg/img/vlr/logo_tw.png">
+							
+		<meta name="theme-color" content="#000">
+		<meta name
+
+============================================================
+
+===== PICK RATE MATCH 4 =====
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+	<head>
+		<title>
+			Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg		</title>
+
+					<meta name="description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+				<meta charset="utf-8">
+
+		<meta property="og:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+		<meta property="og:site_name" content="VLR.gg">
+
+					<meta property="og:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta property="og:image" content="/img/vlr/favicon.png">
+					
+					<meta name="twitter:card" content="summary">
+		
+					<meta name="twitter:site" content="@vlrdotgg">
+		
+		<meta name="twitter:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+
+					<meta name="twitter:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta name="twitter:image" content="https://www.vlr.gg/img/vlr/logo_tw.png">
+							
+		<meta name="theme-color" content="#000">
+		<meta name="msapplication-navbutton-color" content="#000">
+		<meta name="apple-mobile-web-app-status-bar-style" content="#000">
+
+		
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+
+============================================================
+
+===== PICK RATE MATCH 5 =====
+e>
+			Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg		</title>
+
+					<meta name="description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+				<meta charset="utf-8">
+
+		<meta property="og:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+		<meta property="og:site_name" content="VLR.gg">
+
+					<meta property="og:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta property="og:image" content="/img/vlr/favicon.png">
+					
+					<meta name="twitter:card" content="summary">
+		
+					<meta name="twitter:site" content="@vlrdotgg">
+		
+		<meta name="twitter:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+
+					<meta name="twitter:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta name="twitter:image" content="https://www.vlr.gg/img/vlr/logo_tw.png">
+							
+		<meta name="theme-color" content="#000">
+		<meta name="msapplication-navbutton-color" content="#000">
+		<meta name="apple-mobile-web-app-status-bar-style" content="#000">
+
+		
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-T4M8D2R7');<
+
+============================================================
+
+===== PICK RATE MATCH 6 =====
+ntent="Valorant Masters Santiago 2026 agent pick rates by map and team">
+				<meta charset="utf-8">
+
+		<meta property="og:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+		<meta property="og:site_name" content="VLR.gg">
+
+					<meta property="og:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta property="og:image" content="/img/vlr/favicon.png">
+					
+					<meta name="twitter:card" content="summary">
+		
+					<meta name="twitter:site" content="@vlrdotgg">
+		
+		<meta name="twitter:title" content="Valorant Masters Santiago 2026: Agent Pick Rates and Compositions | Valorant Event | VLR.gg">
+
+					<meta name="twitter:description" content="Valorant Masters Santiago 2026 agent pick rates by map and team">
+		
+					
+							<meta name="twitter:image" content="https://www.vlr.gg/img/vlr/logo_tw.png">
+							
+		<meta name="theme-color" content="#000">
+		<meta name="msapplication-navbutton-color" content="#000">
+		<meta name="apple-mobile-web-app-status-bar-style" content="#000">
+
+		
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-T4M8D2R7');</script>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin
+
+============================================================

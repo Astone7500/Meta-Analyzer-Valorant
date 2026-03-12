@@ -1,0 +1,576 @@
+{
+  "status": "success",
+  "data": {
+    "status": 200,
+    "segments": [
+      {
+        "id": "2",
+        "name": "Sentinels",
+        "tag": "SEN",
+        "successor": "",
+        "logo": "https://owcdn.net/img/62875027c8e06.png",
+        "country": "us",
+        "country_name": "United States",
+        "description": "SentinelsSENsentinels.gg@SentinelsUnited States",
+        "social_links": [
+          { "platform": "other", "url": "https://sentinels.gg/" },
+          { "platform": "twitter", "url": "https://x.com/Sentinels" },
+          { "platform": "twitter", "url": "https://twitter.com/vlrdotgg" },
+          { "platform": "discord", "url": "https://discord.com/invite/VLR" }
+        ],
+        "rating": {
+          "rank": "7",
+          "rating": "1798",
+          "peak_rating": "",
+          "streak": "73W47L"
+        },
+        "roster": [
+          {
+            "id": "1265",
+            "url": "https://www.vlr.gg/player/1265/johnqt",
+            "alias": "johnqt",
+            "real_name": "Mohamed Amine Ouarid",
+            "avatar": "https://owcdn.net/img/69741441b9923.png",
+            "country": "ma",
+            "is_captain": true,
+            "role": "",
+            "is_staff": false
+          },
+          {
+            "id": "36245",
+            "url": "https://www.vlr.gg/player/36245/n4rrate",
+            "alias": "N4RRATE",
+            "real_name": "Marshall Massey",
+            "avatar": "https://owcdn.net/img/6974146682328.png",
+            "country": "us",
+            "is_captain": false,
+            "role": "",
+            "is_staff": false
+          },
+          {
+            "id": "8419",
+            "url": "https://www.vlr.gg/player/8419/reduxx",
+            "alias": "Reduxx",
+            "real_name": "Yassin Aboulalazm",
+            "avatar": "https://owcdn.net/img/6974144d86cdb.png",
+            "country": "us",
+            "is_captain": false,
+            "role": "",
+            "is_staff": false
+          },
+          {
+            "id": "30470",
+            "url": "https://www.vlr.gg/player/30470/kyu",
+            "alias": "Kyu",
+            "real_name": "Mirel Braco Hrustemovic",
+            "avatar": "https://owcdn.net/img/688c62cf8c6b1.png",
+            "country": "ca",
+            "is_captain": false,
+            "role": "",
+            "is_staff": false
+          },
+          {
+            "id": "5395",
+            "url": "https://www.vlr.gg/player/5395/cortezia",
+            "alias": "cortezia",
+            "real_name": "Gabriel Cortez",
+            "avatar": "https://owcdn.net/img/69741432dd5e2.png",
+            "country": "br",
+            "is_captain": false,
+            "role": "",
+            "is_staff": false
+          },
+          {
+            "id": "4581",
+            "url": "https://www.vlr.gg/player/4581/jonahp",
+            "alias": "JonahP",
+            "real_name": "Jonah Pulice",
+            "avatar": "https://owcdn.net/img/65e4636c00e46.png",
+            "country": "ca",
+            "is_captain": false,
+            "role": "",
+            "is_staff": false
+          },
+          {
+            "id": "47462",
+            "url": "https://www.vlr.gg/player/47462/zyto",
+            "alias": "Zyto",
+            "real_name": "Bryan Ybanez",
+            "avatar": "https://owcdn.net/img/66c25238e898d.png",
+            "country": "us",
+            "is_captain": false,
+            "role": "manager",
+            "is_staff": false
+          },
+          {
+            "id": "8347",
+            "url": "https://www.vlr.gg/player/8347/ewok",
+            "alias": "Ewok",
+            "real_name": "Marthinus Jacobus Van Der Walt",
+            "avatar": "https://owcdn.net/img/6821f785e3ef1.png",
+            "country": "za",
+            "is_captain": false,
+            "role": "head coach",
+            "is_staff": false
+          },
+          {
+            "id": "28113",
+            "url": "https://www.vlr.gg/player/28113/gunter",
+            "alias": "GUNTER",
+            "real_name": "Luke Clives",
+            "avatar": "https://www.vlr.gg/img/base/ph/sil.png",
+            "country": "gb",
+            "is_captain": false,
+            "role": "assistant coach",
+            "is_staff": false
+          }
+        ],
+        "event_placements": [
+          {
+            "event": "2026/03/06",
+            "series": "",
+            "placement": "",
+            "prize": "",
+            "date": "2026",
+            "url": "https://www.vlr.gg/634632/sentinels-turn-to-jonahp-for-some-education"
+          },
+          {
+            "event": "2026/02/22",
+            "series": "",
+            "placement": "",
+            "prize": "",
+            "date": "2026",
+            "url": "https://www.vlr.gg/627492/sentinels-part-ways-with-kaplan-bring-on-ewok"
+          },
+          {
+            "event": "2026/02/06",
+            "series": "",
+            "placement": "",
+            "prize": "",
+            "date": "2026",
+            "url": "https://www.vlr.gg/618449/eg-leviat-n-ease-past-envy-and-sentinels-at-kickoff"
+          },
+          {
+            "event": "2026/01/26",
+            "series": "",
+            "placement": "",
+            "prize": "",
+            "date": "2026",
+            "url": "https://www.vlr.gg/610252/100-thieves-cloud9-continue-middle-bracket-run-at-kickoff"
+          },
+          {
+            "event": "2026/01/18",
+            "series": "",
+            "placement": "",
+            "prize": "",
+            "date": "2026",
+            "url": "https://www.vlr.gg/605339/furia-delivers-the-first-upset-of-kickoff"
+          },
+          {
+            "event": "...147more articles",
+            "series": "",
+            "placement": "",
+            "prize": "",
+            "date": "",
+            "url": "https://www.vlr.gg/team/news/2/sentinels/"
+          },
+          {
+            "event": "VCT 2026: Americas KickoffMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t9th–10th",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t9th–10th",
+            "placement": "9th",
+            "prize": "",
+            "date": "2026",
+            "url": "https://www.vlr.gg/event/2682/vct-2026-americas-kickoff"
+          },
+          {
+            "event": "Sentinels Invitational 2025Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$7,500",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$7,5002025",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2748/sentinels-invitational-2025"
+          },
+          {
+            "event": "Red Bull Home Ground 2025Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "placement": "5th",
+            "prize": "",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2602/red-bull-home-ground-2025"
+          },
+          {
+            "event": "SEN City Classic 2025Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$10,000",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$10,0002025",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2716/sen-city-classic-2025"
+          },
+          {
+            "event": "Valorant Champions 2025Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t13th–16th$20,000",
+            "series": "Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t13th–16th",
+            "placement": "13th–16th",
+            "prize": "$20,0002025",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2283/valorant-champions-2025"
+          },
+          {
+            "event": "VCT 2025: Americas Stage 2Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd$40,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd",
+            "placement": "3rd",
+            "prize": "$40,0002025",
+            "date": "2025",
+            "url": "https://www.vlr.gg/event/2501/vct-2025-americas-stage-2"
+          },
+          {
+            "event": "Esports World Cup 2025Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–8th$40,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–8th",
+            "placement": "5th–8th",
+            "prize": "$40,0002025",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2449/esports-world-cup-2025"
+          },
+          {
+            "event": "Valorant Masters Toronto 2025Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th$50,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "placement": "5th–6th",
+            "prize": "$50,0002025",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2282/valorant-masters-toronto-2025"
+          },
+          {
+            "event": "VCT 2025: Americas Stage 1Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "",
+            "prize": "",
+            "date": "2025",
+            "url": "https://www.vlr.gg/event/2347/vct-2025-americas-stage-1"
+          },
+          {
+            "event": "Valorant Masters Bangkok 2025Swiss Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th–8th$10,000",
+            "series": "Swiss Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th–8th",
+            "placement": "7th–8th",
+            "prize": "$10,0002025",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2281/valorant-masters-bangkok-2025"
+          },
+          {
+            "event": "VCT 2025: Americas KickoffMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "",
+            "prize": "",
+            "date": "2025",
+            "url": "https://www.vlr.gg/event/2274/vct-2025-americas-kickoff"
+          },
+          {
+            "event": "SOOP Valorant League 2024Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th$5,000",
+            "series": "Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "placement": "5th–6th",
+            "prize": "$5,0002024",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2225/soop-valorant-league-2024"
+          },
+          {
+            "event": "Red Bull Home Ground #5NA Play-ins –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "series": "NA Play-ins –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "",
+            "prize": "",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2171/red-bull-home-ground-5"
+          },
+          {
+            "event": "SEN City ClassicPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd$7,500",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "2nd",
+            "prize": "$7,5002024",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2248/sen-city-classic"
+          },
+          {
+            "event": "Valorant Champions 2024Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4th$130,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4th",
+            "placement": "4th",
+            "prize": "$130,0002024",
+            "date": "",
+            "url": "https://www.vlr.gg/event/2097/valorant-champions-2024"
+          },
+          {
+            "event": "Champions Tour 2024: Americas Stage 2Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th$10,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "placement": "5th–6th",
+            "prize": "$10,0002024",
+            "date": "2024",
+            "url": "https://www.vlr.gg/event/2095/champions-tour-2024-americas-stage-2"
+          },
+          {
+            "event": "Champions Tour 2024: Americas Stage 1Regular Season –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th–8th",
+            "series": "Regular Season –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th–8th",
+            "placement": "7th",
+            "prize": "",
+            "date": "2024",
+            "url": "https://www.vlr.gg/event/2004/champions-tour-2024-americas-stage-1"
+          },
+          {
+            "event": "Champions Tour 2024: Masters MadridPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$250,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$250,0002024",
+            "date": "2024",
+            "url": "https://www.vlr.gg/event/1921/champions-tour-2024-masters-madrid"
+          },
+          {
+            "event": "Champions Tour 2024: Americas KickoffGroup Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4th–6thPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "series": "Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4th–6th",
+            "placement": "4th",
+            "prize": "",
+            "date": "2024",
+            "url": "https://www.vlr.gg/event/1923/champions-tour-2024-americas-kickoff"
+          },
+          {
+            "event": "Sentinels Invitational 2023Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$10,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$10,0002023",
+            "date": "",
+            "url": "https://www.vlr.gg/event/1868/sentinels-invitational-2023"
+          },
+          {
+            "event": "Sentinels Off-Season $5k Bounty ShowmatchShowmatch –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd$500",
+            "series": "Showmatch –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "2nd",
+            "prize": "$5k",
+            "date": "",
+            "url": "https://www.vlr.gg/event/1856/sentinels-off-season-5k-bounty-showmatch"
+          },
+          {
+            "event": "AfreecaTV Valorant LeaguePlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$25,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$25,0002023",
+            "date": "",
+            "url": "https://www.vlr.gg/event/1763/afreecatv-valorant-league"
+          },
+          {
+            "event": "Champions Tour 2023: Americas Last Chance QualifierMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4th",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t4th",
+            "placement": "",
+            "prize": "",
+            "date": "2023",
+            "url": "https://www.vlr.gg/event/1658/champions-tour-2023-americas-last-chance-qualifier"
+          },
+          {
+            "event": "Champions Tour 2023: Americas LeagueRegular Season –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th",
+            "series": "Regular Season –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th",
+            "placement": "",
+            "prize": "",
+            "date": "2023",
+            "url": "https://www.vlr.gg/event/1189/champions-tour-2023-americas-league"
+          },
+          {
+            "event": "Champions Tour 2023: LOCK//IN São PauloBracket Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t17th–32nd$5,000",
+            "series": "Bracket Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t17th–32nd",
+            "placement": "17th–32nd",
+            "prize": "$5,0002023",
+            "date": "2023",
+            "url": "https://www.vlr.gg/event/1188/champions-tour-2023-lock-in-s-o-paulo"
+          },
+          {
+            "event": "Ludwig x Tarik InvitationalMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd$5,000",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd",
+            "placement": "3rd",
+            "prize": "$5,0002023",
+            "date": "",
+            "url": "https://www.vlr.gg/event/1453/ludwig-x-tarik-invitational"
+          },
+          {
+            "event": "Champions Tour North America: Last Chance QualifierMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "placement": "5th",
+            "prize": "",
+            "date": "",
+            "url": "https://www.vlr.gg/event/1130/champions-tour-north-america-last-chance-qualifier"
+          },
+          {
+            "event": "Champions Tour North America Stage 2: ChallengersOpen Qualifier #2 –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd–4thOpen Qualifier #1 –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th–8thGroup Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t11th–12th$6,000",
+            "series": "Open Qualifier #2 –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd–4th",
+            "placement": "3rd",
+            "prize": "$6,0002022",
+            "date": "",
+            "url": "https://www.vlr.gg/event/800/champions-tour-north-america-stage-2-challengers"
+          },
+          {
+            "event": "Champions Tour North America Stage 1: ChallengersGroup Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6thMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t7th–8th$10,000",
+            "series": "Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "placement": "5th",
+            "prize": "$10,0002022",
+            "date": "",
+            "url": "https://www.vlr.gg/event/799/champions-tour-north-america-stage-1-challengers"
+          },
+          {
+            "event": "Valorant Champions 2021Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t9th–12th$20,000",
+            "series": "Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t9th–12th",
+            "placement": "9th–12th",
+            "prize": "$20,0002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/449/valorant-champions-2021"
+          },
+          {
+            "event": "Valorant Champions Tour Stage 3: Masters BerlinPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–8th$25,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–8th",
+            "placement": "5th–8th",
+            "prize": "$25,0002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/466/valorant-champions-tour-stage-3-masters-berlin"
+          },
+          {
+            "event": "Champions Tour North America Stage 3: Challengers PlayoffsMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$40,000",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$40,0002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/578/champions-tour-north-america-stage-3-challengers-playoffs"
+          },
+          {
+            "event": "Champions Tour North America Stage 3: Challengers 1Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$20,000Open Qualifier –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st–8th",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$20,000",
+            "date": "",
+            "url": "https://www.vlr.gg/event/520/champions-tour-north-america-stage-3-challengers-1"
+          },
+          {
+            "event": "Valorant Champions Tour Stage 2: Masters ReykjavíkMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$200,000",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$200,0002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/353/valorant-champions-tour-stage-2-masters-reykjav-k"
+          },
+          {
+            "event": "Champions Tour North America Stage 2: Challengers FinalsMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$40,000",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$40,0002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/372/champions-tour-north-america-stage-2-challengers-finals"
+          },
+          {
+            "event": "Champions Tour North America Stage 2: Challengers 2Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$20,000Open Qualifier –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st–4th",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$20,000",
+            "date": "",
+            "url": "https://www.vlr.gg/event/371/champions-tour-north-america-stage-2-challengers-2"
+          },
+          {
+            "event": "Champions Tour North America Stage 1: MastersMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$60,000",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$60,0002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/333/champions-tour-north-america-stage-1-masters"
+          },
+          {
+            "event": "Champions Tour North America Stage 1: Challengers 2Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd$10,000",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "2nd",
+            "prize": "$10,0002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/306/champions-tour-north-america-stage-1-challengers-2"
+          },
+          {
+            "event": "Champions Tour North America Stage 1: Challengers 1Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$20,000Qualifier –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd–4th",
+            "series": "Main Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$20,000",
+            "date": "",
+            "url": "https://www.vlr.gg/event/291/champions-tour-north-america-stage-1-challengers-1"
+          },
+          {
+            "event": "Nerd Street Gamers Winter ChampionshipPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd$7,500",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "2nd",
+            "prize": "$7,5002021",
+            "date": "",
+            "url": "https://www.vlr.gg/event/216/nerd-street-gamers-winter-championship"
+          },
+          {
+            "event": "JBL Quantum CupPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$25,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$25,0002020",
+            "date": "",
+            "url": "https://www.vlr.gg/event/220/jbl-quantum-cup"
+          },
+          {
+            "event": "First Strike: North AmericaNSG Open Qualifier –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–8thMain Event –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd–4th$10,000NSG Closed Qualifier –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd–4th",
+            "series": "NSG Open Qualifier –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–8th",
+            "placement": "5th",
+            "prize": "$10,000",
+            "date": "",
+            "url": "https://www.vlr.gg/event/186/first-strike-north-america"
+          },
+          {
+            "event": "Pop Flash InvitationalTournament –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$25,000",
+            "series": "Tournament –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$25,0002020",
+            "date": "",
+            "url": "https://www.vlr.gg/event/86/pop-flash-invitational"
+          },
+          {
+            "event": "FaZe Clan InvitationalPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd$15,000Group Stage –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st–4th",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t2nd",
+            "placement": "2nd",
+            "prize": "$15,000",
+            "date": "",
+            "url": "https://www.vlr.gg/event/77/faze-clan-invitational"
+          },
+          {
+            "event": "30Bomb Summer CupPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$3,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$3,0002020",
+            "date": "",
+            "url": "https://www.vlr.gg/event/52/30bomb-summer-cup"
+          },
+          {
+            "event": "PAX Arena InvitationalTournament –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st$10,000",
+            "series": "Tournament –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t1st",
+            "placement": "1st",
+            "prize": "$10,0002020",
+            "date": "",
+            "url": "https://www.vlr.gg/event/63/pax-arena-invitational"
+          },
+          {
+            "event": "Pulse InvitationalPlayoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd$2,000",
+            "series": "Playoffs –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t3rd",
+            "placement": "3rd",
+            "prize": "$2,0002020",
+            "date": "",
+            "url": "https://www.vlr.gg/event/53/pulse-invitational"
+          },
+          {
+            "event": "T1 x Nerd Street Gamers ShowdownTournament –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "series": "Tournament –\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t5th–6th",
+            "placement": "5th",
+            "prize": "",
+            "date": "",
+            "url": "https://www.vlr.gg/event/35/t1-x-nerd-street-gamers-showdown"
+          },
+          {
+            "event": "T1 x Nerd Street Gamers Invitational5th–6th",
+            "series": "5th–6th",
+            "placement": "",
+            "prize": "",
+            "date": "",
+            "url": "https://www.vlr.gg/event/1/t1-x-nerd-street-gamers-invitational"
+          }
+        ],
+        "total_winnings": "$1,194,000"
+      }
+    ]
+  },
+  "meta": null,
+  "message": null
+}

@@ -1,0 +1,357 @@
+{
+  "event": "Valorant Masters Santiago 2026",
+  "map_comps": {
+    "Haven": [
+      {
+        "comp": "viper / omen / sova / neon / killjoy",
+        "count": 3
+      },
+      {
+        "comp": "yoru / astra / fade / chamber / phoenix",
+        "count": 1
+      },
+      {
+        "comp": "yoru / omen / fade / chamber / phoenix",
+        "count": 1
+      },
+      {
+        "comp": "yoru / sova / neon / astra / cypher",
+        "count": 1
+      },
+      {
+        "comp": "yoru / omen / sova / neon / cypher",
+        "count": 1
+      },
+      {
+        "comp": "yoru / omen / sova / neon / killjoy",
+        "count": 1
+      },
+      {
+        "comp": "viper / omen / sova / neon / chamber",
+        "count": 1
+      }
+    ],
+    "Pearl": [
+      {
+        "comp": "sova / astra / waylay / killjoy / tejo",
+        "count": 1
+      },
+      {
+        "comp": "yoru / neon / astra / fade / cypher",
+        "count": 1
+      },
+      {
+        "comp": "viper / neon / waylay / skye / harbor",
+        "count": 1
+      },
+      {
+        "comp": "yoru / sova / neon / astra / cypher",
+        "count": 1
+      },
+      {
+        "comp": "yoru / astra / waylay / fade / killjoy",
+        "count": 1
+      },
+      {
+        "comp": "yoru / sova / neon / astra / killjoy",
+        "count": 1
+      }
+    ],
+    "Breeze": [
+      {
+        "comp": "viper / yoru / omen / sova / jett",
+        "count": 2
+      },
+      {
+        "comp": "viper / yoru / omen / sova / neon",
+        "count": 2
+      },
+      {
+        "comp": "viper / yoru / sova / neon / astra",
+        "count": 1
+      },
+      {
+        "comp": "viper / yoru / sova / astra / jett",
+        "count": 1
+      },
+      {
+        "comp": "viper / yoru / sova / cypher / jett",
+        "count": 1
+      }
+    ],
+    "Split": [
+      {
+        "comp": "viper / yoru / omen / fade / raze",
+        "count": 2
+      },
+      {
+        "comp": "viper / yoru / omen / neon / fade",
+        "count": 2
+      },
+      {
+        "comp": "viper / omen / neon / skye / vyse",
+        "count": 1
+      },
+      {
+        "comp": "viper / neon / astra / waylay / fade",
+        "count": 1
+      },
+      {
+        "comp": "viper / yoru / astra / fade / raze",
+        "count": 1
+      },
+      {
+        "comp": "viper / omen / neon / waylay / skye",
+        "count": 1
+      },
+      {
+        "comp": "viper / yoru / omen / waylay / fade",
+        "count": 1
+      },
+      {
+        "comp": "viper / omen / waylay / skye / raze",
+        "count": 1
+      }
+    ],
+    "Corrode": [
+      {
+        "comp": "viper / astra / waylay / skye / iso",
+        "count": 1
+      },
+      {
+        "comp": "viper / omen / waylay / fade / vyse",
+        "count": 1
+      },
+      {
+        "comp": "sova / neon / astra / phoenix / kayo",
+        "count": 1
+      },
+      {
+        "comp": "viper / yoru / omen / neon / fade",
+        "count": 1
+      }
+    ],
+    "Abyss": [
+      {
+        "comp": "yoru / omen / sova / astra / waylay",
+        "count": 2
+      },
+      {
+        "comp": "viper / omen / sova / waylay / tejo",
+        "count": 1
+      },
+      {
+        "comp": "sova / neon / astra / waylay / harbor",
+        "count": 1
+      },
+      {
+        "comp": "yoru / neon / astra / skye / harbor",
+        "count": 1
+      },
+      {
+        "comp": "omen / sova / astra / waylay / tejo",
+        "count": 1
+      },
+      {
+        "comp": "yoru / omen / sova / waylay / cypher",
+        "count": 1
+      },
+      {
+        "comp": "yoru / sova / astra / waylay / harbor",
+        "count": 1
+      }
+    ],
+    "Bind": [
+      {
+        "comp": "viper / yoru / fade / raze / brimstone",
+        "count": 2
+      },
+      {
+        "comp": "skye / raze / harbor / brimstone / gekko",
+        "count": 1
+      },
+      {
+        "comp": "viper / yoru / astra / waylay / fade",
+        "count": 1
+      },
+      {
+        "comp": "viper / yoru / waylay / fade / brimstone",
+        "count": 1
+      },
+      {
+        "comp": "viper / neon / waylay / skye / brimstone",
+        "count": 1
+      },
+      {
+        "comp": "viper / neon / skye / chamber / brimstone",
+        "count": 1
+      }
+    ]
+  },
+  "overall_comps": [
+    {
+      "comp": "viper / omen / sova / neon / killjoy",
+      "count": 3
+    },
+    {
+      "comp": "viper / yoru / omen / neon / fade",
+      "count": 3
+    },
+    {
+      "comp": "yoru / sova / neon / astra / cypher",
+      "count": 2
+    },
+    {
+      "comp": "viper / yoru / omen / sova / jett",
+      "count": 2
+    },
+    {
+      "comp": "viper / yoru / omen / sova / neon",
+      "count": 2
+    },
+    {
+      "comp": "viper / yoru / omen / fade / raze",
+      "count": 2
+    },
+    {
+      "comp": "yoru / omen / sova / astra / waylay",
+      "count": 2
+    },
+    {
+      "comp": "viper / yoru / fade / raze / brimstone",
+      "count": 2
+    },
+    {
+      "comp": "yoru / astra / fade / chamber / phoenix",
+      "count": 1
+    },
+    {
+      "comp": "yoru / omen / fade / chamber / phoenix",
+      "count": 1
+    },
+    {
+      "comp": "yoru / omen / sova / neon / cypher",
+      "count": 1
+    },
+    {
+      "comp": "yoru / omen / sova / neon / killjoy",
+      "count": 1
+    },
+    {
+      "comp": "viper / omen / sova / neon / chamber",
+      "count": 1
+    },
+    {
+      "comp": "sova / astra / waylay / killjoy / tejo",
+      "count": 1
+    },
+    {
+      "comp": "yoru / neon / astra / fade / cypher",
+      "count": 1
+    },
+    {
+      "comp": "viper / neon / waylay / skye / harbor",
+      "count": 1
+    },
+    {
+      "comp": "yoru / astra / waylay / fade / killjoy",
+      "count": 1
+    },
+    {
+      "comp": "yoru / sova / neon / astra / killjoy",
+      "count": 1
+    },
+    {
+      "comp": "viper / yoru / sova / neon / astra",
+      "count": 1
+    },
+    {
+      "comp": "viper / yoru / sova / astra / jett",
+      "count": 1
+    },
+    {
+      "comp": "viper / yoru / sova / cypher / jett",
+      "count": 1
+    },
+    {
+      "comp": "viper / omen / neon / skye / vyse",
+      "count": 1
+    },
+    {
+      "comp": "viper / neon / astra / waylay / fade",
+      "count": 1
+    },
+    {
+      "comp": "viper / yoru / astra / fade / raze",
+      "count": 1
+    },
+    {
+      "comp": "viper / omen / neon / waylay / skye",
+      "count": 1
+    },
+    {
+      "comp": "viper / yoru / omen / waylay / fade",
+      "count": 1
+    },
+    {
+      "comp": "viper / omen / waylay / skye / raze",
+      "count": 1
+    },
+    {
+      "comp": "viper / astra / waylay / skye / iso",
+      "count": 1
+    },
+    {
+      "comp": "viper / omen / waylay / fade / vyse",
+      "count": 1
+    },
+    {
+      "comp": "sova / neon / astra / phoenix / kayo",
+      "count": 1
+    },
+    {
+      "comp": "viper / omen / sova / waylay / tejo",
+      "count": 1
+    },
+    {
+      "comp": "sova / neon / astra / waylay / harbor",
+      "count": 1
+    },
+    {
+      "comp": "yoru / neon / astra / skye / harbor",
+      "count": 1
+    },
+    {
+      "comp": "omen / sova / astra / waylay / tejo",
+      "count": 1
+    },
+    {
+      "comp": "yoru / omen / sova / waylay / cypher",
+      "count": 1
+    },
+    {
+      "comp": "yoru / sova / astra / waylay / harbor",
+      "count": 1
+    },
+    {
+      "comp": "skye / raze / harbor / brimstone / gekko",
+      "count": 1
+    },
+    {
+      "comp": "viper / yoru / astra / waylay / fade",
+      "count": 1
+    },
+    {
+      "comp": "viper / yoru / waylay / fade / brimstone",
+      "count": 1
+    },
+    {
+      "comp": "viper / neon / waylay / skye / brimstone",
+      "count": 1
+    },
+    {
+      "comp": "viper / neon / skye / chamber / brimstone",
+      "count": 1
+    }
+  ]
+}
